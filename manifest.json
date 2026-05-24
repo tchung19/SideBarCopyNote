@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "QuickCopy Notes",
+  "version": "1.0.0",
+  "description": "A side panel with notes you can click to instantly copy. Perfect for frequently used text like phone numbers, emails, and more.",
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "activeTab"
+  ],
+  "action": {
+    "default_title": "Open QuickCopy Notes"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
